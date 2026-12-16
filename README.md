@@ -26,7 +26,7 @@ Ich baue KI-Anwendungen von der Anforderungsklärung über die Architektur bis z
 
 ### Wie ich arbeite
 
-Am sichersten bin ich in Python. Ich entwickle mit KI-Werkzeugen wie Claude Code; Architektur, Anforderungen und Tests verantworte ich selbst.
+In Python und SQL habe ich solide Grundlagen. Ich entwickle mit KI-Werkzeugen wie Claude Code; Architektur, Anforderungen und Tests verantworte ich selbst.
 
 **Stack:** Python · FastAPI · PostgreSQL · Supabase · Qdrant · AWS · Docker · TypeScript · React · Next.js · Flutter
 
